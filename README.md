@@ -29,8 +29,7 @@ If you need help in exporting your game to the web, see the official Godot [Expo
 
 ## Limitations
 
-- only single-threaded exports are supported.
-- only `Export Project` option supported (no PCK/ZIP)
+- only single-threaded exports tested.
 - your 2 mandatory custom images must be in PNG format.  Any number of additional files can also be auto exported. Any number of additional files of any type (GIF, BMP, CSS, JSON) except HTML files.
 - your mandatory custom images are recommended to be 1280×720 or smaller.
 
